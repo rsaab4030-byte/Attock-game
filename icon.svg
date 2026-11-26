@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14141a"/>
+      <stop offset="100%" stop-color="#070709"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="18" y="18" width="476" height="476" rx="96" fill="none" stroke="url(#gold)" stroke-width="8" opacity="0.65"/>
+  <!-- Map grid lines -->
+  <path d="M90 170 H422 M90 256 H422 M90 342 H422 M170 90 V422 M256 90 V422 M342 90 V422" stroke="#1f2937" stroke-width="6"/>
+  <!-- Main roads -->
+  <path d="M70 256 H442 M256 70 V442" stroke="#27272a" stroke-width="26" stroke-linecap="round"/>
+  <path d="M70 256 H442 M256 70 V442" stroke="#eab308" stroke-width="4" stroke-dasharray="14 14"/>
+  <!-- Center location pin -->
+  <path d="M256 122 C204 122 164 162 164 214 C164 282 256 386 256 386 C256 386 348 282 348 214 C348 162 308 122 256 122 Z" fill="url(#gold)"/>
+  <circle cx="256" cy="212" r="42" fill="#0a0a0c"/>
+  <text x="256" y="224" font-family="system-ui, sans-serif" font-size="34" font-weight="900" fill="#fbbf24" text-anchor="middle">AC</text>
+  <!-- Bottom badge text -->
+  <rect x="116" y="396" width="280" height="54" rx="16" fill="#111827" stroke="#d4af37" stroke-width="4"/>
+  <text x="256" y="431" font-family="system-ui, sans-serif" font-size="24" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="2">ATTOCK GTA</text>
+</svg>
